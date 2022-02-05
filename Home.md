@@ -12,4 +12,7 @@ The cutting-stock problem is the problem of cutting standard-sized pieces of sto
 * can be formulated as an integer linear programming problem.
 
 # Also See
+* [[Basic Python]]
+
+# Reference
 * https://en.wikipedia.org/wiki/Cutting_stock_problem
