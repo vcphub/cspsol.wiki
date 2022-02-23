@@ -11,3 +11,4 @@
 
 # Ref
 * [[Business analytics]]
+* [[Types of Constraints]]
