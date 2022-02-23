@@ -5,12 +5,19 @@ The available constraint types are linear, SOS, quadratic (both convex and non-c
  Note that the matrix-oriented Gurobi APIs (C, MATLAB, and R) require the right-hand side of a linear constraint to be a constant, while the object-oriented APIs (C++, Java, .NET, and Python) allow arbitrary linear expressions on both sides of the comparator.
 
 
-A constraint in Gurobi captures a restriction on the values that a set of variables may take. The simplest example is a linear constraint, which states that a linear expression on a set of variables take a value that is either less-than-or-equal, greater-than-or-equal, or equal to another linear expression. 
+# Range Constraints
+?
 
-The available constraint types are linear, SOS, quadratic (both convex and non-convex), and general.
+# Logical Constraints 
+## Logical Constraints on binary variables
+* AND
+* OR
+* Exclusive 
 
- Note that the matrix-oriented Gurobi APIs (C, MATLAB, and R) require the right-hand side of a linear constraint to be a constant, while the object-oriented APIs (C++, Java, .NET, and Python) allow arbitrary linear expressions on both sides of the comparator.
-
+## Logical Constraints on variable result
+* AND
+* OR
+* Exclusive
 
 # SOS Constraints
 
