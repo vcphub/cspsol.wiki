@@ -33,3 +33,20 @@ General constraints are mostly a convenience feature,
 ### MIN
 ### AND
 ### OR
+
+Note that adding any of these constraints to an otherwise continuous model will transform it into a MIP
+As stated above, each general constraint has an equivalent MIP formulation that consists of linear and SOS constraints, and possibly auxiliary variables. Thus, you could always model such constraints yourself without using a Gurobi general constraint. 
+
+## Function Constraints
+
+Gurobi supports the following function constraints, each with somewhat different syntax and semantics (<span>$</span>x<span>$</span> and <span>$</span>y<span>$</span> below are Gurobi decision variables, and other terms are constants provided as input when the constraint is added to the model):
+
+* Polynomial
+* Natural exponential: 
+* Exponential: 
+* Natural logarithm: 
+* Logarithm: 
+* Power: 
+* Sine: 
+* Cosine: 
+* Tangent: 
