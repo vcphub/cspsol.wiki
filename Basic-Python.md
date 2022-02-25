@@ -19,6 +19,38 @@ If you intend to use PuLP in your model, you will need the import statement. The
 >> from pulp import *
 ```
 
+# Functions
+Functions can be define using the keyword define.
+
+```
+def name(inputparameter1, inputparameter2, . . .):
+    #function body
+```
+
+# Classes
+Consider following example:
+
+```
+class Pattern:
+    cost = 1
+    trimValue = 0.04
+    totalRollLength = 20
+    lenOpts = [5, 7, 9]
+
+def __init__(self,name,lengths = None):
+    self.name = name
+    self.lengthsdict = dict(zip(self.lenOpts,lengths))
+
+def __str__(self):
+    return self.name
+
+def trim(self):
+    return Pattern.totalRollLength - sum([int(i)*self.lengthsdict[i] for i in self.lengthsdict])
+```
+
 # Also See
 * [[Optaplanner]]
 * [[OptaPy]]
+
+# Ref
+* https://coin-or.github.io/pulp/main/basic_python_coding.html
