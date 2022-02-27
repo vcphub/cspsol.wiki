@@ -14,3 +14,5 @@ Constraint is non-binding if the inequality is strict.
 
 Equality constraint is always binding.
 
+# See
+* [[Feasible region]]
