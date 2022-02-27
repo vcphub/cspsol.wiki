@@ -12,3 +12,5 @@ If we ignore inactive constraint then we get the same solution.
 At a solution, an inequality constraint might be binding, if for the solution, constraint right hand side is equal to left hand side.
 Constraint is non-binding if the inequality is strict.
 
+Equality constraint is always binding.
+
